@@ -1,4 +1,5 @@
-In this project, let's build a **Credit Card** by applying the concepts we have learned till now.
+## CreditCardPaymentDetails
+**Credit Card** 
 
 ### Refer to the image below:
 
@@ -31,17 +32,6 @@ In this project, let's build a **Credit Card** by applying the concepts we have 
 ### Completion Instructions
 
 <details>
-<summary>Functionality to be added</summary>
-<br/>
-
-The app must have the following functionalities
-
-- When a credit card number is provided in the card number input, then the provided value should be displayed on the credit card
-- When a credit cardholder name is provided in the cardholder name input, then the provided value should be displayed on the credit card
-
-</details>
-
-<details>
 <summary>Implementation Files</summary>
 <br/>
 
@@ -58,22 +48,6 @@ Use these files to complete the implementation:
 <br>
 
 - To convert a string value to uppercase we can use `toUpperCase()`
-</details>
-
-### Important Note
-
-<details>
-<summary>Click to view</summary>
-
-<br/>
-
-**The following instructions are required for the tests to pass**
-
-- **Styled Components** should be used for styling purposes
-- HTML input element for card number should have the placeholder as **Card Number**
-- HTML input element for cardholder name should have the placeholder as **Cardholder Name**
-- HTML container element with `data-testid` as **creditCard** should have the background image URL as the given credit card image URL
-
 </details>
 
 ### Resources
@@ -107,9 +81,3 @@ Use these files to complete the implementation:
 
 </details>
 
-> ### _Things to Keep in Mind_
->
-> - All components you implement should go in the `src/components` directory.
-> - Don't change the component folder names as those are the files being imported into the tests.
-> - **Do not remove the pre-filled code**
-> - Want to quickly review some of the concepts you’ve been learning? Take a look at the Cheat Sheets.
